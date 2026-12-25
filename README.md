@@ -3,8 +3,8 @@
 Landing page responsive de la formation NAJM / Sprint Hub (Sprint 02 — Task 01).
 Construite avec **Vite**, **React (JSX)** et **Tailwind CSS** : sans état, sans événements React, sans API.
 
-**Auteur :** _à compléter_
-**Groupe :** _à compléter (G1 ou G2)_
+**Auteur :** Saad Kanoun
+**Groupe :** G2
 
 ## Captures
 
