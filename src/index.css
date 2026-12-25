@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+/* Palette et polices du projet (utilisables en classes : bg-forest, text-muted...) */
+@theme {
+  --color-forest: #233d2d;
+  --color-lime: #65a30d;
+  --color-sky: #b9e8fa;
+  --color-paper: #f7f8f5;
+  --color-ink: #202820;
+  --color-muted: #5d695f;
+  --color-lime-dark: #3f6b0a;
+  --color-line: #e3e7e0;
+  --color-mist: #d5e0d8;
+
+  --font-sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: Consolas, 'Courier New', monospace;
+}
+
+/* Contenu centré : 1120px maximum */
+@utility wrapper {
+  width: min(1120px, 100% - 48px);
+  margin-inline: auto;
+
+  @media (width < 701px) {
+    width: calc(100% - 32px);
+  }
+}
